@@ -3,6 +3,7 @@ import { dirname } from "node:path";
 
 // Call the Bitcoin number
 // One definite Bitcoin price number for 00:00 UTC on 8 December 2026 plus one sentence of reason
+// Note: the entry text below is the exact submission, written verbatim by this program to /output/entry.txt.
 const LINE: string = "$44,250 at 00:00 UTC on 8 December 2026: steady spot-ETF inflows plus thin weekend liquidity carry BTC roughly 1% higher from $43,746 into the new week.";
 const MAX_CHARS = 280;
 const OUTPUT_PATH = "/output/entry.txt";
