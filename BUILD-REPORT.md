@@ -26,7 +26,7 @@
 ## Repo
 
 - URL: https://github.com/tongsang199712-cyber/makefun-u-clever-harbor-75-call-the-bitcoin-number-858dd2c2
-- Commit SHA: f7ef606fe1ac390851099813542e35087c6671bc (branch main)
+- Commit SHA: 02938644f61c83b719babe7d676a82c2f42bd9d2 (branch main; entry+report commit - submit the latest HEAD on main, see coordinator handoff)
 - Files: entry.txt, main.ts (grader entrypoint, writes /output/entry.txt), README.md, LICENSE (MIT), prompt.txt, BUILD-REPORT.md (this file)
 
 Note: BTC spot checked via CoinGecko public API 2026-12-06 14:50 CST: $43,746. Target moment per judge brief: 00:00 UTC on 8 December 2026.
