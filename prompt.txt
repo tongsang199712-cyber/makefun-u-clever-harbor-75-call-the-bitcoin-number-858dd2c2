@@ -1,0 +1,7 @@
+Task (from coordinator, 2026-12-06 ~14:50 CST): build a free one-line make.fun bounty entry for slug u-clever-harbor-75-call-the-bitcoin-number-858dd2c2 (title: Call the Bitcoin number, deadline 2026-12-06 21:45 CST CST). Do not bundle, do not submit; build + local grade + push repo, report to coordinator for unified bundle submission.
+
+Competition brief (from kit competition.yaml / RULES.txt):
+One definite Bitcoin price number for 00:00 UTC on 8 December 2026 plus one sentence of reason. Current BTC checked via CoinGecko public API 2026-12-06 14:50 CST: $43,746. Judge: definite number + reason; driver named and causal; specific/checkable; reason supports size of move; clear in one pass. Being right is never scored. Gate: 1-280 chars.
+
+Gate: entry.txt must be UTF-8 text of 1 to 280 characters, not only white space.
+Deliverables in this directory: entry.txt (the one line), main.ts (grader entrypoint, writes /output/entry.txt), README.md, LICENSE (MIT), prompt.txt (this file), BUILD-REPORT.md (written after build/grade/push).
